@@ -1,0 +1,402 @@
+[
+  [
+    "Nasıl temizlerim?",
+    "yıkama"
+  ],
+  [
+    "Merhaba, Nasıl temizlerim?",
+    "yıkama"
+  ],
+  [
+    "Kırlent için Nasıl temizlerim?",
+    "yıkama"
+  ],
+  [
+    "Bir sorum var. Nasıl temizlerim?",
+    "yıkama"
+  ],
+  [
+    "Lütfen yardımcı olun. Nasıl temizlerim?",
+    "yıkama"
+  ],
+  [
+    "Kaç derecede yıkayayım?",
+    "yıkama"
+  ],
+  [
+    "Merhaba, Kaç derecede yıkayayım?",
+    "yıkama"
+  ],
+  [
+    "Kırlent için Kaç derecede yıkayayım?",
+    "yıkama"
+  ],
+  [
+    "Bir sorum var. Kaç derecede yıkayayım?",
+    "yıkama"
+  ],
+  [
+    "Lütfen yardımcı olun. Kaç derecede yıkayayım?",
+    "yıkama"
+  ],
+  [
+    "Makineye atılır mı?",
+    "yıkama"
+  ],
+  [
+    "Merhaba, Makineye atılır mı?",
+    "yıkama"
+  ],
+  [
+    "Kırlent için Makineye atılır mı?",
+    "yıkama"
+  ],
+  [
+    "Bir sorum var. Makineye atılır mı?",
+    "yıkama"
+  ],
+  [
+    "Lütfen yardımcı olun. Makineye atılır mı?",
+    "yıkama"
+  ],
+  [
+    "Elde mi yıkanır?",
+    "yıkama"
+  ],
+  [
+    "Merhaba, Elde mi yıkanır?",
+    "yıkama"
+  ],
+  [
+    "Kırlent için Elde mi yıkanır?",
+    "yıkama"
+  ],
+  [
+    "Bir sorum var. Elde mi yıkanır?",
+    "yıkama"
+  ],
+  [
+    "Lütfen yardımcı olun. Elde mi yıkanır?",
+    "yıkama"
+  ],
+  [
+    "Leke nasıl çıkar?",
+    "yıkama"
+  ],
+  [
+    "Merhaba, Leke nasıl çıkar?",
+    "yıkama"
+  ],
+  [
+    "Kırlent için Leke nasıl çıkar?",
+    "yıkama"
+  ],
+  [
+    "Bir sorum var. Leke nasıl çıkar?",
+    "yıkama"
+  ],
+  [
+    "Lütfen yardımcı olun. Leke nasıl çıkar?",
+    "yıkama"
+  ],
+  [
+    "Eni kaç?",
+    "ölçü"
+  ],
+  [
+    "Merhaba, Eni kaç?",
+    "ölçü"
+  ],
+  [
+    "Kırlent için Eni kaç?",
+    "ölçü"
+  ],
+  [
+    "Bir sorum var. Eni kaç?",
+    "ölçü"
+  ],
+  [
+    "Lütfen yardımcı olun. Eni kaç?",
+    "ölçü"
+  ],
+  [
+    "Boyu nedir?",
+    "ölçü"
+  ],
+  [
+    "Merhaba, Boyu nedir?",
+    "ölçü"
+  ],
+  [
+    "Kırlent için Boyu nedir?",
+    "ölçü"
+  ],
+  [
+    "Bir sorum var. Boyu nedir?",
+    "ölçü"
+  ],
+  [
+    "Lütfen yardımcı olun. Boyu nedir?",
+    "ölçü"
+  ],
+  [
+    "Ne kadar büyük?",
+    "ölçü"
+  ],
+  [
+    "Merhaba, Ne kadar büyük?",
+    "ölçü"
+  ],
+  [
+    "Kırlent için Ne kadar büyük?",
+    "ölçü"
+  ],
+  [
+    "Bir sorum var. Ne kadar büyük?",
+    "ölçü"
+  ],
+  [
+    "Lütfen yardımcı olun. Ne kadar büyük?",
+    "ölçü"
+  ],
+  [
+    "Ölçüleri ne?",
+    "ölçü"
+  ],
+  [
+    "Merhaba, Ölçüleri ne?",
+    "ölçü"
+  ],
+  [
+    "Kırlent için Ölçüleri ne?",
+    "ölçü"
+  ],
+  [
+    "Bir sorum var. Ölçüleri ne?",
+    "ölçü"
+  ],
+  [
+    "Lütfen yardımcı olun. Ölçüleri ne?",
+    "ölçü"
+  ],
+  [
+    "Kaç santim?",
+    "ölçü"
+  ],
+  [
+    "Merhaba, Kaç santim?",
+    "ölçü"
+  ],
+  [
+    "Kırlent için Kaç santim?",
+    "ölçü"
+  ],
+  [
+    "Bir sorum var. Kaç santim?",
+    "ölçü"
+  ],
+  [
+    "Lütfen yardımcı olun. Kaç santim?",
+    "ölçü"
+  ],
+  [
+    "Ne zaman gelir?",
+    "teslimat"
+  ],
+  [
+    "Merhaba, Ne zaman gelir?",
+    "teslimat"
+  ],
+  [
+    "Kırlent için Ne zaman gelir?",
+    "teslimat"
+  ],
+  [
+    "Bir sorum var. Ne zaman gelir?",
+    "teslimat"
+  ],
+  [
+    "Lütfen yardımcı olun. Ne zaman gelir?",
+    "teslimat"
+  ],
+  [
+    "Paketim nerede?",
+    "teslimat"
+  ],
+  [
+    "Merhaba, Paketim nerede?",
+    "teslimat"
+  ],
+  [
+    "Kırlent için Paketim nerede?",
+    "teslimat"
+  ],
+  [
+    "Bir sorum var. Paketim nerede?",
+    "teslimat"
+  ],
+  [
+    "Lütfen yardımcı olun. Paketim nerede?",
+    "teslimat"
+  ],
+  [
+    "Kargo kaç gün sürer?",
+    "teslimat"
+  ],
+  [
+    "Merhaba, Kargo kaç gün sürer?",
+    "teslimat"
+  ],
+  [
+    "Kırlent için Kargo kaç gün sürer?",
+    "teslimat"
+  ],
+  [
+    "Bir sorum var. Kargo kaç gün sürer?",
+    "teslimat"
+  ],
+  [
+    "Lütfen yardımcı olun. Kargo kaç gün sürer?",
+    "teslimat"
+  ],
+  [
+    "Elime ne zaman geçer?",
+    "teslimat"
+  ],
+  [
+    "Merhaba, Elime ne zaman geçer?",
+    "teslimat"
+  ],
+  [
+    "Kırlent için Elime ne zaman geçer?",
+    "teslimat"
+  ],
+  [
+    "Bir sorum var. Elime ne zaman geçer?",
+    "teslimat"
+  ],
+  [
+    "Lütfen yardımcı olun. Elime ne zaman geçer?",
+    "teslimat"
+  ],
+  [
+    "Teslim tarihi nedir?",
+    "teslimat"
+  ],
+  [
+    "Merhaba, Teslim tarihi nedir?",
+    "teslimat"
+  ],
+  [
+    "Kırlent için Teslim tarihi nedir?",
+    "teslimat"
+  ],
+  [
+    "Bir sorum var. Teslim tarihi nedir?",
+    "teslimat"
+  ],
+  [
+    "Lütfen yardımcı olun. Teslim tarihi nedir?",
+    "teslimat"
+  ],
+  [
+    "Paramı geri alabilir miyim?",
+    "iade"
+  ],
+  [
+    "Merhaba, Paramı geri alabilir miyim?",
+    "iade"
+  ],
+  [
+    "Kırlent için Paramı geri alabilir miyim?",
+    "iade"
+  ],
+  [
+    "Bir sorum var. Paramı geri alabilir miyim?",
+    "iade"
+  ],
+  [
+    "Lütfen yardımcı olun. Paramı geri alabilir miyim?",
+    "iade"
+  ],
+  [
+    "Geri göndermek istiyorum?",
+    "iade"
+  ],
+  [
+    "Merhaba, Geri göndermek istiyorum?",
+    "iade"
+  ],
+  [
+    "Kırlent için Geri göndermek istiyorum?",
+    "iade"
+  ],
+  [
+    "Bir sorum var. Geri göndermek istiyorum?",
+    "iade"
+  ],
+  [
+    "Lütfen yardımcı olun. Geri göndermek istiyorum?",
+    "iade"
+  ],
+  [
+    "Beğenmedim nasıl iade ederim?",
+    "iade"
+  ],
+  [
+    "Merhaba, Beğenmedim nasıl iade ederim?",
+    "iade"
+  ],
+  [
+    "Kırlent için Beğenmedim nasıl iade ederim?",
+    "iade"
+  ],
+  [
+    "Bir sorum var. Beğenmedim nasıl iade ederim?",
+    "iade"
+  ],
+  [
+    "Lütfen yardımcı olun. Beğenmedim nasıl iade ederim?",
+    "iade"
+  ],
+  [
+    "Vazgeçtim ürünü nasıl geri yollarım?",
+    "iade"
+  ],
+  [
+    "Merhaba, Vazgeçtim ürünü nasıl geri yollarım?",
+    "iade"
+  ],
+  [
+    "Kırlent için Vazgeçtim ürünü nasıl geri yollarım?",
+    "iade"
+  ],
+  [
+    "Bir sorum var. Vazgeçtim ürünü nasıl geri yollarım?",
+    "iade"
+  ],
+  [
+    "Lütfen yardımcı olun. Vazgeçtim ürünü nasıl geri yollarım?",
+    "iade"
+  ],
+  [
+    "İade süresi kaç gün?",
+    "iade"
+  ],
+  [
+    "Merhaba, İade süresi kaç gün?",
+    "iade"
+  ],
+  [
+    "Kırlent için İade süresi kaç gün?",
+    "iade"
+  ],
+  [
+    "Bir sorum var. İade süresi kaç gün?",
+    "iade"
+  ],
+  [
+    "Lütfen yardımcı olun. İade süresi kaç gün?",
+    "iade"
+  ]
+]

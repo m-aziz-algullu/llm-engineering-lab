@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="tr">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>LLM Lab · Anlamsal arama</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: auto;
+      padding: 32px 5%;
+      max-width: 1080px;
+      background: #f5f5ef;
+      color: #172d29;
+      font: 16px/1.55 system-ui;
+    }
+    header,
+    form,
+    .pair {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 14px;
+    }
+    header {
+      border-bottom: 1px solid #cfd8d1;
+      padding-bottom: 22px;
+    }
+    a {
+      color: #125f50;
+    }
+    h1 {
+      font-size: clamp(32px, 5vw, 56px);
+      letter-spacing: -0.05em;
+      line-height: 1.05;
+      margin: 50px 0 14px;
+    }
+    h2 {
+      font-size: 19px;
+      margin: 0 0 16px;
+    }
+    input,
+    button {
+      font: inherit;
+      padding: 15px;
+      border-radius: 9px;
+      border: 1px solid #becac2;
+    }
+    input {
+      flex: 1;
+      min-width: 0;
+    }
+    button {
+      background: #105949;
+      color: white;
+      cursor: pointer;
+    }
+    button:disabled {
+      opacity: 0.6;
+    }
+    form {
+      margin: 30px 0 10px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 18px;
+      margin-top: 20px;
+    }
+    article {
+      background: white;
+      border-radius: 16px;
+      padding: 25px;
+      min-width: 0;
+    }
+    small,
+    b {
+      color: #14725c;
+    }
+    small {
+      letter-spacing: 0.12em;
+      font-weight: 700;
+    }
+    span {
+      background: #dcf3e9;
+      white-space: pre-wrap;
+      padding: 4px 7px;
+      display: inline-block;
+      margin: 2px;
+      border-radius: 5px;
+    }
+    span:nth-child(even) {
+      background: #fff0cd;
+    }
+    pre {
+      white-space: pre-wrap;
+      overflow-wrap: anywhere;
+      font: 14px/1.6 monospace;
+    }
+    meter {
+      width: 100%;
+      height: 16px;
+      margin: 4px 0 17px;
+      accent-color: #167b63;
+    }
+    @media (max-width: 650px) {
+      .grid {
+        grid-template-columns: 1fr;
+      }
+      form {
+        align-items: stretch;
+        flex-direction: column;
+      }
+    }
+  </style>
+  <header>
+    <strong>LLM / LAB</strong><a href="/docs">FastAPI · Tüm deneyler ↗</a>
+  </header>
+  <main>
+    <h1>Bir soru nasıl eşleşir?</h1>
+    <p>
+      Soruyu değiştir, hangi belgenin öne çıktığını gör. Bu sayfa yalnızca yerel
+      modelleri kullanır.
+    </p>
+    <form>
+      <input
+        aria-label="Soru"
+        maxlength="500"
+        required
+        value="Kılıfı çamaşır makinesine atabilir miyim?"
+      /><button>Aramayı çalıştır →</button>
+    </form>
+    <div role="status"></div>
+    <section class="grid">
+      <article>
+        <small>01 / TOKEN</small>
+        <h2 id="count">Metnin parçaları</h2>
+        <div id="parts"></div>
+      </article>
+      <article>
+        <small>02 / EMBEDDING</small>
+        <h2>384 boyutlu soru vektörü</h2>
+        İlk 12 değer
+        <pre id="vector"></pre>
+      </article>
+      <article>
+        <small>03 / ARAMA</small>
+        <h2>Kosinüs benzerliği</h2>
+        <div id="matches"></div>
+      </article>
+      <article>
+        <small>04 / BAĞLAM</small>
+        <h2 id="budget">Modele gidecek bilgiler</h2>
+        <pre id="context"></pre>
+      </article>
+    </section>
+  </main>
+  <script>
+    const select = (selector) => document.querySelector(selector);
+    async function request(path, text) {
+      const response = await fetch(path, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ text }),
+      });
+      if (!response.ok)
+        throw Error("Deney çalışmadı. Terminaldeki hatayı kontrol et.");
+      return response.json();
+    }
+    async function run(event) {
+      event.preventDefault();
+      const text = select("input").value;
+      const button = select("button");
+      const status = select("[role=status]");
+      button.disabled = true;
+      status.textContent = "Yerel model hesaplıyor…";
+      try {
+        const tokens = await request("/tokens", text);
+        select("#count").textContent = tokens.count + " token · o200k_base";
+        select("#parts").replaceChildren();
+        for (const part of tokens.parts) {
+          const chip = document.createElement("span");
+          chip.textContent = part;
+          select("#parts").append(chip);
+        }
+        const embedding = await request("/embedding", text);
+        select("#vector").textContent = embedding.vector
+          .slice(0, 12)
+          .map((n) => n.toFixed(5))
+          .join("  ");
+        const report = await request("/search", text);
+        select("#matches").replaceChildren();
+        for (const match of report.matches) {
+          const label = document.createElement("div");
+          label.textContent = match.score.toFixed(3) + "  ·  " + match.body;
+          const bar = document.createElement("meter");
+          bar.min = -1;
+          bar.max = 1;
+          bar.value = match.score;
+          select("#matches").append(label, bar);
+        }
+        select("#budget").textContent =
+          report.before + " → " + report.after + " token";
+        select("#context").textContent = JSON.stringify(
+          report.context,
+          null,
+          2,
+        );
+        status.textContent =
+          "Örnek sipariş F42 · 4 belge · Ücretli API çağrısı yok";
+      } catch (error) {
+        status.textContent = error.message;
+      } finally {
+        button.disabled = false;
+      }
+    }
+    select("form").addEventListener("submit", run);
+    select("form").requestSubmit();
+  </script>
+</html>
